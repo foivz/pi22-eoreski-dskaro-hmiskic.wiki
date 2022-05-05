@@ -1,7 +1,8 @@
-### SVEUČILIŠTE U ZAGREBU
-### FAKULTET ORGANIZACIJE I INFORMATIKE
+**SVEUČILIŠTE U ZAGREBU**
 
-### Projektna dokumentacija iz kolegija Programsko inženjerstvo
+**FAKULTET ORGANIZACIJE I INFORMATIKE**
+
+Projektna dokumentacija iz kolegija Programsko inženjerstvo
 
 PI22-56 - eoreski-hmiskic-dskaro:
 
