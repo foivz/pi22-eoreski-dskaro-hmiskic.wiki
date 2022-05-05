@@ -2,7 +2,7 @@
 
 **FAKULTET ORGANIZACIJE I INFORMATIKE**
 
-Projektna dokumentacija iz kolegija Programsko inženjerstvo
+**Projektna dokumentacija iz kolegija Programsko inženjerstvo**
 
 PI22-56 - eoreski-hmiskic-dskaro:
 
