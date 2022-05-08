@@ -89,4 +89,26 @@ Obrazloženje | Zahtjev je potreban kako bi krajnji korisnik imao mogućnost zap
 Način provjere | Zahtjev je ispunjen ukoliko se na glavnom izborniku pritiskom na tipku „Pregled primki“ otvori forma s naslovom „Pregled primki“ u kojemu se nalaze podaci o određenim primkama te ukoliko se pritiskom na tipku „Kreiraj primku“ otvori nova forma čijim se ispunjavanjem u popis primki doda novo ispunjena primka s točnim podacima.
 Prioritet [1-5] (1 najveći, 5 najmanji) | 3
 
+Identifikator | F07
+---------------- | --- 
+Kreiranje računa | Funkcija zadužena za kreiranje računa. Sustav će omogućiti kreiranje računa u koji bi se dodavale stavke lijekova zajedno s njihovim nazivom, cijenom, količinom i iznosom, a na kraju bi pisao ukupan iznos računa u kunama. Pritiskom na tipku „Izdaj račun“ kreirat će se novi račun u bazi podataka, a u suprotnom klikom na tipku „Obriši lijek“ iz popisa lijekova obrisat će se trenutno odabrani lijek. Forma se zatvara pritiskom na tipku „Zatvori“.
+Obrazloženje | Zahtjev je potreban kako bi krajnji korisnik aplikacije mogao izdati račun kupcu u poslovnici ljekarne.
+Način provjere | Zahtjev je ispunjen ukoliko se na glavnom izborniku pritiskom na tipku „Kreiranje računa“ otvori forma s naslovom „Kreiraj račun“ čijim se popunjavanjem i pritiskom na tipku „Izdaj račun“  račun uspješno dodaje u bazu podataka( listu računa).
+Prioritet [1-5] (1 najveći, 5 najmanji) | 3
+
+Identifikator | F08
+---------------- | --- 
+Upravljanje zaposlenicima | Funkcija zadužena za dodavanje novih korisničkih računa zaposlenika ili ažuriranje postojećih. Funkcija dozvoljena ulozi administrator. Sustav će omogućiti pregled zaposlenika i njihovih podataka: ime i prezime, uloga, status, kontakt. Pritiskom na tipku „Dodaj zaposlenika“ otvara se nova forma u koju je moguće unijeti osnovne podatke o korisniku, ali i korisničko ime i lozinku koji će, ovisno o datoj ulozi, dati novom korisniku određene ovlasti u aplikaciji prilikom njihova korištenja u funkciji za prijavu i validaciju. Pritiskom na tipku „Ažuriraj korisnika“ moći će se mijenjati podaci o korisniku te uloga koja određuje ovlasti.
+Obrazloženje | Zahtjev je potreban kako bi administrator mogao dodati novi korisnički račun za novog zaposlenika ili ažurirati postojeći račun te dati nekom korisniku određene ovlasti nad aplikacijom.
+Način provjere | Zahtjev je ispunjen ukoliko se dodavanjem ili ažuriranjem zaposlenika ažurira i popis s podacima u formi „Pregled zaposlenika“.
+Prioritet [1-5] (1 najveći, 5 najmanji) | 1
+
+Identifikator | F09
+---------------- | --- 
+Izvješća| Funkcija zadužena za prikaz računa i izvješća o zaradi i prodanim lijekovima. Sustav će omogućiti pregled izdanih računa i ovisno o tome koji je račun trenutno odabran, sustav će omogućiti generiranje tog računa u PDF obliku. Sustav će omogućiti pregled statistike o mjesečnoj i tjednoj zaradi u kunama te pregled statistike o stanju na zalihama i najprodavanijim lijekovima prikazano grafički.
+Obrazloženje | Zahtjev je potreban kako bi se omogućio pregled izdanih računa zajedno s određenim podacima te generirao račun u PDF obliku. Potreban je i da se vidi statistika prodanih lijekova te statistika o zaradi.
+Način provjere | Zahtjev je ispunjen ukoliko se na glavnoj formi pritiskom na tipku „Izvješća“ otvori forma „Izvješća“ u kojoj je prikazan popis računa, a ovisno o tome koji je odabran, može generirati u obliku PDF-a na pritisak tipke „Generiranje PDF računa“.Također je vidljiv grafički prikaz, podaci o zaradi i stanju na zalihi.
+Prioritet [1-5] (1 najveći, 5 najmanji) | 4
+
+
 
