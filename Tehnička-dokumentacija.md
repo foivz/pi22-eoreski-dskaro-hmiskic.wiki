@@ -237,3 +237,124 @@ Forma Dodaj lijek
 Forma Ažuriraj lijek
 
 [[https://github.com/foivz/pi22-eoreski-dskaro-hmiskic/blob/master/Documentation/wireframe_azuriraj_lijek.jpg|alt=wireframe-azuriraj-lijek]]
+
+## 2.4 Inventura
+U sljedećim će potpoglavljima detaljnije biti objašnjena funkcionalnost „Inventura“.
+### 2.4.1 ERA dijagram
+Na slici ispod vidljiv je ERA dijagram jednog dijela aplikacije. Označene tablice su dio dijagrama koji se koristi pri izvršavanju funkcionalnosti ‘Inventura’. To su tablice: inventura, stavka_inventure, zaposlenik i lijek. Svaka inventura može imati više lijekova te zato postoji tablica stavke_inventure. Veza od inventure prema stavki je 1:n. Stavka inventure je zapravo lijek i zato je povezana s tablicom lijek. Veza između njih 1:n. Također je potrebna tablica zaposlenik jer se mora znati tko provodi inventuru. Veza je 1:n jer jedan zaposlenik može provoditi više inventura, ali jednu inventuru provodi samo jedan zaposlenik.
+
+[[https://github.com/foivz/pi22-eoreski-dskaro-hmiskic/blob/master/Documentation/era_inventura.png|alt=Era invenutra]]
+
+### 2.4.2 Dijagram klasa
+Na sljedećoj slici prikazan je dijagram klasa koje se koriste pri obavljanju inventure. Za razliku od ERA dijagrama, osim klasa koje se i tamo spominju, na ovom dijagramu vidimo i klase koje će biti implementirane u samoj aplikaciji. Kao na primjer: klase koje su napravljene za forme ili za korisničke kontrole. Svaka klasa osim svog naslova, ima atribute koji će vjerno pratiti ono što se nalazi na formi, to jest atribute klasa (objekata) te metode koja svaka od klasa ima odnosno implementira.
+
+[[https://github.com/foivz/pi22-eoreski-dskaro-hmiskic/blob/master/Documentation/KlaseInventura.png|alt=Dijagram klasa invenutra]]
+
+### 2.4.3 Use Case dijagram
+Za daljni opis ove funkcionalnosti koristit ću Use Case dijagram za inventuru ili u ovom slučaju samo označeni dio ovog općenitijeg Use Case dijagrama. Na dijagramu je vidljivo da korisnik (“obični zaposlenik”) može pregledati sve inventure te kao ekstenziju toga sve stavke određene inventure. Ta dva slučaja korištenja su dostupna s forme za pregled inventura. Ako je trenutno ulogiran admin, u ovom slučaju voditelj ljekarne, on s te forme može otvoriti formu za kreiranje inventurnog lista. To će učiti tako da klikne na gumb ‘Kreiraj inventurni list’. Također još jedna ekstenzija koja je vidljiva na dijagramu je slučaj korištenja Ažuriranje stanja robe. Pri kreiranju i popunjavanju inventurnog lista, bit će implementirano da se stanja robe, to jest lijekova, također mijenjaju (stanje količine određenog lijeka na zalihi). 
+
+[[https://github.com/foivz/pi22-eoreski-dskaro-hmiskic/blob/master/Documentation/usecase_inventura.png|alt=Use case invenutra]]
+
+### 2.4.4 Dijagram aktivnosti 
+U nastavku ću opisati jedan dijagram ponašanja, to jest dijagram aktivnosti. Na dijagramu postoje tri swimlane-a: admin, korisnik te sama aplikacija- PharmaTech. Ovdje je na detaljniji način prikazano koji sve koraci postoje pri izvršavanju funkcionlanosti inventure. Kao što je već prije navedeno, postoje dvije forme, prva koja se klikom na gumb otvara s glavne forme je forma za pregled. Druga koju samo admin može otvoriti s forme za pregled je forma za kreiranje inventurnog lista. U dva završna čvora, koja označavaju kraj dijagrama aktivnosti, ulaze samo aktivnosti ‘Zatvori formu’ . Jedan iz prve forme i drugi iz druge forme.
+
+[[https://github.com/foivz/pi22-eoreski-dskaro-hmiskic/blob/master/Documentation/dijagram_akt_inventura.png|alt=Dijagram aktivnosti invenutra]]
+
+### 2.4.5 Dijagram slijeda
+Nakon dijagrama aktivnosti, koji je predstavljao dijagram ponašanja, sljedeće ću opisati jedan dijagram međudjelovanja, to jest dijagram slijeda. Na dijagramu je prikazano kako klase ove funkcionlanosti međusobno komuniciraju. Korisnik će krenuti od glavne forme s koje dolazi do forme Pregled Inventura. Tamo osim što ima pregled svih završenih inventura može se kreirati i nova inventura, to jest inventurni list. Ono što se tu vidi,a nije se vidjelo na dijagramu aktivnosti je komunikacija s korisničkom kontrolom Inventura. Ona služi za dodavanje stavki invenuture. Također se vidi komunikacija aplikacije s bazom podataka. 
+
+[[https://github.com/foivz/pi22-eoreski-dskaro-hmiskic/blob/master/Documentation/dijagram_slijeda_inventura.png|alt=Dijagram slijeda invenutra]]
+
+### 2.4.6 Wireframes 
+Osim dijagrama i ERA modela za jasno shvaćanje ove, a i svake druge funkcionalnosti, napravljeni su wireframe-ovi formi koje će biti implementirane. One prate sve do sada objašnjeno. Prva forma je ‘Pregled inventura’, a druga je ‘Inventurni list’. Ispod su wireframe-ovi koji ih predstavljaju.
+
+Forma Pregled inventura
+
+[[https://github.com/foivz/pi22-eoreski-dskaro-hmiskic/blob/master/Documentation/wireframe_pregledinventure.jpg|alt=Wireframe pregled invenutra]]
+
+Forma Inventurni list
+
+[[https://github.com/foivz/pi22-eoreski-dskaro-hmiskic/blob/master/Documentation/wireframe-inventurni_list.jpg|alt=Wireframe invenutrni list]]
+
+## 2.5 Narudžba lijekova
+U sljedećim će potpoglavljima detaljnije biti objašnjena funkcionalnost „Narudžba lijekova“.
+
+### 2.5.1 ERA dijagram
+
+Kao i kod prošle funkcionalnosti, na slici ispod vidljiv je ERA dijagram jednog dijela aplikacije. Označene tablice su dio dijagrama koji se koristi pri izvršavanju funkcionalnosti ‘Narudžba lijekova’. To su tablice: narudžbenica, stavka_narudžbe, zaposlenik, dobavljac i lijek. Narudžbenica može imati više lijekova te zato postoji tablica stavke_narudžbe. Veza od narudžbenice prema stavki je 1:n. Stavka narudžbe je zapravo lijek i zato je povezana s tablicom lijek. Veza između njih 1:n. Također je potrebna tablica zaposlenik jer se mora znati tko je naručitelj. Veza je 1:n jer jedan zaposlenik može izraditi više narudžbenica, ali jednu narudžbenicu izrađuje samo jedan zaposlenik. Osim ovih veza i tablica koje strukturom podsjećaju na funkcionalnost inventure, ovdje se još nalazi i dodatna tablica dobavljač. Povezana je s narudžbenicom. To je i logično jer se mora znati od kojeg dobavljača se naručuje određeni lijek. Veza između njih je 1:n ( jedan dobavljač može biti na više narudžbenica, a na jednoj narudžebnici je samo jedan dobavljač).
+
+[[https://github.com/foivz/pi22-eoreski-dskaro-hmiskic/blob/master/Documentation/era_naru%C4%8Divanje.png|alt=Era narudzba lijekova]]
+
+### 2.5.2 Dijagram klasa
+
+Na slici ispod prikazan je dijagram klasa koje se koriste pri implementaciji funkcionalnosti ‘Narudžbe lijekova’. Na ovom dijagramu vidimo klase koje su napravljene za implementaciju forme ili korisničke kontrole. Postoje klase, koje se podudaraju s ERA dijagramom: lijek, narudžbenica, stavka narudžbe, dobavljač i zaposlenik. Osim ovih klasa, vidimo forme: pregled narudžbi te narudžebnica, i korisničku kontrolu istog naziva- narudžebnica.
+
+[[https://github.com/foivz/pi22-eoreski-dskaro-hmiskic/blob/master/Documentation/KlaseNarudzbe.png|alt=Dijagram klasa narudzba lijekova]]
+
+### 2.5.3. Use Case dijagram
+Sljedeći dijagram koji ću koristiti kako bi pobliže opisala ovu funkcionalnost je dijagram slučajeva korištenja. Označen je dio koji prikazuje ovu funkcionalost, to jest njene slučajeve korištenja. Na dijagramu je vidljivo da korisnik(“obični zaposlenik”) može pregledati sve narudžbenice te kao ekstenziju toga sve stavke određene narudžbenice. Oba slučaja korištenja su dostupna s forme za pregled narudžbenice. Samo onaj s ulogom admina, to jest voditelja ljekarne ima pravo kreirati narudžebnicu, što također vidimo kao jedan slučaj korištenja na Use Case dijagramu.
+
+[[https://github.com/foivz/pi22-eoreski-dskaro-hmiskic/blob/master/Documentation/usecase_narud%C5%BEba.png|alt=Use case narudzba lijekova]]
+
+### 2.5.4 Dijagram aktivnosti 
+U nastavku ću opisati dijagram aktivnosti koji je napravljen za ovu funkcionalnost. Na dijagramu postoje tri swimlane-a: admin, korisnik te aplikacija- PharmaTech. Ovdje je na detaljniji način prikazano koje sve aktivnosti postoje pri obavljanju funkcionlanosti narudžbe lijekova. Kao što je već spomenuto, postoje dvije forme, prva koja se otvara s glavne forme je forma za pregled narudžbenica. Druga koju samo admin može otvoriti s forme za pregled je forma za kreiranje narudžbenice. U dva završna čvora, koja označavaju kraj dijagrama aktivnosti, ulaze samo aktivnosti ‘Zatvori formu’ . Jedan iz prve forme i drugi iz druge forme.
+
+[[https://github.com/foivz/pi22-eoreski-dskaro-hmiskic/blob/master/Documentation/dijagram_aktivnosti_narudzba_lijekova.png|alt=Dijagram aktivnosti narudzba lijekova]]
+
+### 2.5.5 Wireframes 
+Osim dijagrama i ERA modela za jasno shvaćanje ove, a i svake druge funkcionalnosti, napravljeni su wireframe-ovi formi koje će biti implementirane. One prate sve do sada objašnjeno. Prvi wireframe predstavlja formu ‘Pregled narudžbi’, a drgi formu ‘Narudžbenica’.	
+
+Forma Pregled narudžbi
+
+[[https://github.com/foivz/pi22-eoreski-dskaro-hmiskic/blob/master/Documentation/wireframe_pregled_narudzbi.jpg|alt=Wireframe pregled narudzbenica]]
+
+Forma Narudžbenica
+
+[[https://github.com/foivz/pi22-eoreski-dskaro-hmiskic/blob/master/Documentation/wireframe_narudzbenica.jpg|alt=Wireframe narudzbenica]]
+
+## 2.6 Zaprimanje lijekova
+U sljedećim će potpoglavljima detaljnije biti objašnjena funkcionalnost „Zaprimanje “.
+
+### 2.6.1 ERA dijagram 
+Označeni dio ERA dijagrama predstavlja ERA dijagram za ovu funkcionlanost . Označene tablice su dio dijagrama koji se koristi pri izvršavanju funkcionalnosti ‘Zaprimanje’. To su tablice: skladisna_primka, stavka_primke, narudzbenica, dobavljac, zaposlenik i lijek. Svaka primka može imati više lijekova te zato postoji tablica stavke_primke. Veza od skladišne primke prema stavki je 1:n. Stavka primke je zapravo lijek i zato je povezana s tablicom lijek. Veza između njih 1:n. Također je potrebna tablica zaposlenik jer se mora znati tko zaprima dostavu(sastavlja primku). Veza je 1:n jer jedan zaposlenik može sataviti više primki, ali jednu primku može sastaviti samo jedan zaposlenik. Tablica skladisna_primka povezana je s tablicom narudzbenica jer se one uspoređuju. Također je potrebna i tablica dobavljac jer se primka sastavlja na temelju dostave jednog dobavljača.
+
+[[https://github.com/foivz/pi22-eoreski-dskaro-hmiskic/blob/master/Documentation/era_zaprimanje.png |alt=Era zaprimanje]]
+
+### 2.6.2 Dijagram klasa
+Na slici ispod prikazan je dijagram klasa koje se koriste pri implementaciji funkcionalnosti ‘Zaprimanje’. Na ovom dijagramu vidimo klase koje su napravljene za implementaciju forme ili korisničke kontrole. Postoje klase, koje se podudaraju s ERA dijagramom: lijek, narudžbenica, primka, stavka primke, dobavljač i zaposlenik. Osim ovih klasa, vidimo forme: pregled primki te zaprimanje lijekova, i korisničku kontrolu istog naziva- primka.
+
+[[https://github.com/foivz/pi22-eoreski-dskaro-hmiskic/blob/master/Documentation/KlaseZaprimanje.png |alt=Dijagram klasa zaprimanje]]
+
+### 2.6.3 Use Case dijagram
+Sljedeći dijagram koji će biti opisan  je dijagram slučajeva korištenja za ovu funkcionalnost. Označen je dio koji se odnosi na zaprimanje lijekova. Na dijagramu je vidljivo da korisnik (“obični zaposlenik”) može pregledati sve primke te kao ekstenziju toga sve stavke određene primke. Oba slučaja korištenja su dostupna s forme za pregled primki. Također zaposlenik može i kreirati primku, što je također prikazano kao jedan slučaj korištenja. Onaj s ulogom admina, to jest voditelja ljekarne nasljeđuje sve ono što može i obični korisnik.
+
+[[https://github.com/foivz/pi22-eoreski-dskaro-hmiskic/blob/master/Documentation/usecase_zaprimanje.png |alt=Use case zaprimanje]]
+
+### 2.6.4 Dijagram aktivnosti 
+U nastavku će biti opisan dijagram aktivnosti koji je napravljen za ovu funkcionalnost. Na dijagramu postoje dva swimlane-a: korisnik te sama aplikacija- PharmaTech. Ovdje je prikazano koje sve aktivnosti postoje pri odrađivanju funkcionlanosti zaprimanja. Postoje dvije forme implementirane za ovu funkcionalnost, prva koja se otvara s glavne forme je forma za pregled primki. Druga je  forma za kreiranje primke koja se otvara s forme za pregled primki. U dva završna čvora, koja označavaju kraj dijagrama aktivnosti, ulaze samo aktivnosti ‘Zatvori formu’. Jedan iz prve forme te drugi iz druge forme.
+
+[[https://github.com/foivz/pi22-eoreski-dskaro-hmiskic/blob/master/Documentation/dijagram_aktivnsoti_zaprimanje.png |alt=Dijagram aktivnosti zaprimanje]]
+
+### 2.6.5 Wireframes 
+Osim dijagrama i ERA modela za jasno shvaćanje ove, a i svake druge funkcionalnosti, napravljeni su wireframe-ovi formi koje će biti implementirane. One prate sve do sada objašnjeno. Prvi wireframe predstavlja formu ‘Pregled primki’, a drugi formu ‘Zaprimanje lijekova’.	
+
+Forma Pregled primki
+
+[[https://github.com/foivz/pi22-eoreski-dskaro-hmiskic/blob/master/Documentation/wireframe_pregled_primki.jpg |alt=Wireframe pregled primki]]
+
+Forma Zaprimanje lijekova
+
+[[https://github.com/foivz/pi22-eoreski-dskaro-hmiskic/blob/master/Documentation/wireframe_zaprimanje.jpg |alt=Wireframe zaprimanje]]
+
+
+
+
+
+
+
+
+
+
+
+
+
