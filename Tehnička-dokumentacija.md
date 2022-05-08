@@ -38,4 +38,38 @@ F07 |Kreiranje računa  |Pomoću ove funkcionalnosti možemo kreirati račun tak
 F08 |Upravljanje zaposlenicima | Dodavanje novih zaposlenika/ ažuriranje podataka o zaposleniku.  | Dominik Škaro
 F09 |Izvješća | Izvješća o zaradi i prodanim lijekovima, statistika o stanju na zalihi. Račun će također biti u obliku izvješća i bit će omogućeno generiranje PDF-a. | Dominik Škaro
 
+### 1.2.3 KARAKTERISTIKE KORISNIKA
+U ovom su potpoglavlju opisane uloge za koje očekujemo da će koristiti aplikaciju PharmaTech, a to su zaposlenik ljekarne, u našem slučaju korisnik te voditelj ljekarne, odnosno administrator. Da bi mogli koristiti ostale funkcije aplikacije prvo se potrebno prijaviti u aplikaciju unosom korisničkog imena i lozinke. Autentifikacijom korisnika ili administratora otvara se mogućnost korištenja ostalih funkcionalnosti aplikacije, ovisno o ovlastima.
+-	Administrator: uloga u aplikaciji koja ima najveće ovlasti, a važno je napomenuti da ima sve ovlasti uloge niže razine (korisnik). Za razliku od korisnika, administrator ima ovlasti kreiranja inventurnog lista i narudžbenice. Ima pristup funkciji upravljanja zaposlenicima gdje može dodati novog zaposlenika i dodijeliti mu određene atribute te može ažurirati postojeće (promjena korisničkog imena, lozinke, statusa)
+-	Korisnik: uloga u aplikaciji čijim statusom upravlja administrator. Dok administrator može kreirati inventurni list i narudžbenicu, korisnik ih može samo čitati. Korisnik je zaposlenik ljekarne i mora biti iskusan i informatički pismen za upravljanjem aplikacije. Korisnik ima mogućnost prijave u aplikaciju, pregleda lijekova i njihova upravljanja (kreiranje, čitanje, ažuriranje i brisanje). Korisnik također ima mogućnost kreiranja primke u kojoj ručno uspoređuje artikle narudžbenice i primke. 
+
+### 1.2.4 POTREBNO ZNANJE ZA KORIŠTENJE APLIKACIJE
+Korištenje aplikacije PharmaTech od krajnjeg korisnika zahtijeva osnovna predznanja korištenja računala. Aplikacija i sam dizajn dovoljno su intuitivni i jednostavni za korištenje, a implementirana je i korisnička podrška, odnosno korisnička dokumentacija koja se smješta u sam programski proizvod i dostupna je tipkom F1, pri čemu se korisniku otvara ona dokumentacija koja se odnosi na kontekst u kojem je kliknut F1. Ukoliko krajnji korisnik i dalje ne može pronaći pomoć, pritiskom tipke F1 uz dokumentaciju prikazana je e-adresa korisničke službe putem koje se krajnji korisnik aplikacije može savjetovati o pomoći i daljnjem korištenju aplikacije.
+
+## 1.3 FUNKCIONALNI ZAHTJEVI
+Identifikator | F01
+------------- | ---
+Prijava i validacija korisnika | Funkcija zadužena za prijavu i validaciju korisnika u sustav. Prilikom pokretanja aplikacije potrebno se validirati. Validacija je moguća ukoliko se uneseno korisničko ime i lozinka poklapaju s onima u bazi podataka. Korisničko ime može se sastojati isključivo od slova, a lozinka se može sastojati od slova i brojeva. Ukoliko su uneseni krivi podaci, izbacuje se greška koja ukazuje na neuspješnost prijave, odnosno same validacije. 
+Obrazloženje | Zahtjev je potreban kako bi se validiranom korisniku dala određena prava i ovlasti, bio on administrator ili korisnik.
+Način provjere | Zahtjev je ispunjen ukoliko se nakon upisa korisničkog imena i lozinke klikom na gumb „Prijava“ otvori nova forma s izbornikom.
+Prioritet [1-5] (1 najveći, 5 najmanji) | 1
+
+Identifikator | F02
+------------- | ---
+Pregled lijekova | Funkcija zadužena za pregled lijekova i informacija o njima. Sustav će omogućiti ispis svih lijekova što podrazumijeva: naziv lijeka, je li za lijek potreban recept, cijena lijeka i količina na zalihi. Omogućeno je pretraživanje lijeka po imenu, sortiranje abecedno uzlazno i silazno po nazivu lijeka te filtriranje prema opciji je li za lijek potreban recept ili ne.
+Obrazloženje | Zahtjev je potreban kako bi krajnji korisnik znao krucijalne informacije o lijekovima, kao što su naziv lijeka, njihova cijena, količina na zalihi i je li za određeni lijek potreban recept. 
+Način provjere | Zahtjev je ispunjen ukoliko se na glavnom izborniku pritiskom na tipku „Pregled lijekova“ otvori forma s naslovom „Pregled lijekova“ u kojemu se nalaze podaci o određenim lijekovima.
+Prioritet [1-5] (1 najveći, 5 najmanji) | 2
+
+Identifikator | F03
+------------- | ---
+Upravljanje lijekovima | Funkcija zadužena za dodavanje, čitanje, ažuriranje i brisanje lijekova iz baze podataka. Korisnik bi prilikom dodavanja lijeka u bazu podataka unosio podatke o njegovom nazivu, jedinici mjere, roku trajanja, načinu primjene, potrebnom receptu, cijeni, nabavnoj cijeni i količini na zalihi. Ažuriranjem lijeka korisnik bi ažurirao gore navedene podatke, a čitanjem bi, uz dvostruki klik na lijek, vidio detaljnije podatke od onih koji se nalaze u formi „Pregled lijekova“. Klikom na „Izbriši lijek“ korisnik bi izbrisao taj lijek iz baze podataka.
+Obrazloženje | Zahtjev je potreban kako bi krajnji korisnik znao detaljnije informacije o lijekovima, kako bi određene lijekove ažurirao te kako bi lijekove mogao brisati ili dodavati u bazu podataka. 
+Način provjere | Zahtjev je ispunjen ukoliko se ispune svi navedeni uvjeti: 1. Dodavanje lijeka – dio je zadovoljavajući ukoliko se s forme „Pregled lijekova“ pritiskom na tipku „Dodaj lijek“ otvori forma „Dodaj lijek“ te ukoliko se s forme „Dodaj lijek“ ispunjavanjem navedenih tekstualnih polja i pritiskom na tipku „Dodaj“ ažurira popis lijekova na formi „Pregled lijekova“ s novo dodanim lijekom.
+2. Čitanje lijeka – dio je zadovoljavajući ukoliko se dvostrukim klikom na određeni lijek u formi „Pregled lijekova“ pojavi nova forma „Detalji o lijeku“ s podacima o odabranom lijeku.
+3. Ažuriranje lijeka – dio je zadovoljavajući ukoliko se s forme „Pregled lijekova“ pritiskom na tipku „Ažuriraj lijek“ otvori forma „Ažuriraj lijek“ te ukoliko se pritiskom na tipku „Ažuriraj“ unutar forme „Ažuriraj lijek“ ažuriraju podaci i informacije o lijeku iz forme „Detalji o lijeku“.
+4. Brisanje lijeka - dio je zadovoljavajući ukoliko se na formi „Pregled lijekova“ iz popisa lijekova klikom miša odabere lijek te se on obriše iz iste tablice pritiskom na tipku „Izbriši lijek“.
+Prioritet [1-5] (1 najveći, 5 najmanji) | 2
+
+
 
