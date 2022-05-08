@@ -110,5 +110,18 @@ Obrazloženje | Zahtjev je potreban kako bi se omogućio pregled izdanih računa
 Način provjere | Zahtjev je ispunjen ukoliko se na glavnoj formi pritiskom na tipku „Izvješća“ otvori forma „Izvješća“ u kojoj je prikazan popis računa, a ovisno o tome koji je odabran, može generirati u obliku PDF-a na pritisak tipke „Generiranje PDF računa“.Također je vidljiv grafički prikaz, podaci o zaradi i stanju na zalihi.
 Prioritet [1-5] (1 najveći, 5 najmanji) | 4
 
+## 1.4 Nefunkcionalni zahtjevi
+
+-	Performanse: Performanse aplikacije PharmaTech su mjerenja aplikacije prilikom odaziva u različitim situacijama, a cilj je da aplikacija u što kraćem vremenskom intervalu procesuira podatke i ima što kraće vrijeme odziva na radnje korisnika.
+-	Sigurnost: Za korištenje aplikacije potrebno se validirati unosom ispravne kombinacije korisničkog imena i lozinke u svrhu zaštite korisničkih podataka i podataka aplikacije od neovlaštenog pristupa.
+-	Dostupnost: Za korištenje aplikacije svaka funkcionalnost i usluge koje aplikacija pruža moraju biti dostupne u bilo kojem trenutku.
+-	Dizajn: Korisničko sučelje treba biti prilagođeno potrebama korisnika, odnosno dizajn mora biti intuitivan i user-friendly kako bi se krajnji korisnik mogao što jednostavnije snaći. Korisnik u svakom trenutku korištenja aplikacije mora znati što će neka tipka ili napraviti.
+-	Skalabilnost: Sustav mora biti sposoban podnijeti sve veću količinu posla dodavanjem resursa u sustav, odnosno pružiti tvrtkama potencijal rasta.
+
+### 1.4.1 Izgled softvera
+
+Za izgled aplikacije koristit ćemo formalan stil. Glavna boja koja će biti ukomponirana u dizajnu softvera će biti zelena boja. Izgled softvera će biti user-friendly odnosno neće biti teško razumijeti kako koristiti aplikaciju čak i pri prvom korištenju. Raspored elemenata će biti intuitivan te će se kroz cijelu aplikaciju voditi princip da je s lijeve strane gumb za zatvaranje forme na kojoj se obavlja funcionalnost, a s desne gumb za provođenje funkcionalnosti(npr. spremi, ažuriraj, dodaj…). Naslov aplikacije će biti vidljiv na formi za prijavu te na glavnoj formi aplikacije. Logo aplikacije, uz navedene forme na kojima se vidi naslov, je također prikazan na svim sekundarnim formama koje predstavljaju funkcionalnosti aplikacije PharmaTech.
+
+
 
 
