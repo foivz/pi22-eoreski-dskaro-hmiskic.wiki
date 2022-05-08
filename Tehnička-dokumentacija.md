@@ -1,31 +1,31 @@
-# SADRŽAJ
+# Sadržaj
 
 
-# 1. SPECIFIKACIJA ZAHTJEVA
+# 1. Specifikacija zahtjeva
 
-## 1.1 UVOD
+## 1.1 Uvod
 Aplikacija PharmaTech osmišljena je kako bi pružila potporu poduzećima u farmaceutskoj industriji, specifičnije ljekarnama. Također, osmišljene su osnovne funkcije kao prijava i autentifikacija korisnika te funkcije od pregleda i ispisa lijekova iz baze podataka do njihovog naručivanja i zaprimanja u bazu podataka. Mogu se istaknuti i funkcije kao što je izrada izvješća te upravljanje korisničkim računima. Korisnici ove aplikacije bili bi zaposlenici ljekarne kao obični korisnici i voditelj kao administrator određene jedinice. U poglavlju tehničke dokumentacije jasnije će biti opisan funkcionalni i nefunkcionalni korisnički zahtjevi te svrha i opseg dokumenta.
 
-### 1.1.1 SVRHA
+### 1.1.1 Svrha
 Svrha specifikacije korisničkih zahtjeva je opis onoga što će softver raditi i kako se očekuje da će raditi. Tehnička dokumentacija opisuje funkcionalnosti aplikacije te uloge i specifikaciju dizajna, odnosno izgled i upotrebljivost softvera. Također opisuje funkcionalnost koju proizvod treba da ispuni potrebe korisnika, ali i naručitelja. Ovaj bi dokument trebao prikazati potpunu sliku cijelog projekta. Definiranjem ciljeva projekta zajedno sa specifikacijama korisničkih zahtjeva lakše je popločiti put za završetak samog projekta, a zato je potrebno da ovaj dokument razumiju i čitaju članovi projektnog tima koji su odgovorni za izradu projekta i dokumentacije, ali i sami naručitelji aplikacije.
 
-### 1.1.2 OPSEG
+### 1.1.2 Opseg
 Aplikacija PharmaTech potpuno je novo softversko rješenje osmišljeno i usmjereno na pružanje potpore ljekarnama, a pridodalo bi mnogobrojne funkcionalnosti te bi korisnicima olakšalo pregled i pretraživanje lijekova. Također bi ubrzalo proces provođenja inventure, naručivanja lijekova te njihovog zaprimanja pomoću baze podataka za koju postoji mogućnost kreiranja, čitanja, ažuriranja i brisanja lijekova. Aplikacija PharmaTech koristila bi se u svrhe naručivanja i zaprimanja lijekova, kreiranja izvješća, odnosno statistike vezane za lijekove. Ovu aplikaciju neće koristiti kupci lijekova u trgovini, nego zaposlenici ljekarne koji ne bi imali potrebu telefonskim putem zvati dobavljača lijekova i dogovaranja sastanaka. Korištenjem aplikacije PharmaTech efikasnije bi se izvršavale svakodnevne aktivnosti u poslovanju ljekarne kao i njeno vođenje i upravljanje.
 
-### 1.1.3 DEFINICIJE, AKRONIMI, SKRAĆENICE
+### 1.1.3 Definicije, akronimi, skraćenice
 U ovom će poglavlju biti definirani osnovni pojmovi, akronimi i skraćenice koji se koriste u specifikaciji, a koji su potrebni da bi se moglo ispravno razumjeti dokument specifikacije korisničkih zahtjeva.
 -	PharmaTech – naziv softverskog rješenja
 -	Korisnik – krajnji korisnik aplikacije koji nema potpune ovlasti nad aplikacijom, odnosno zaposlenik ljekarne
 -	Administrator – također krajnji korisnik aplikacije, ali ima potpune ovlasti nad aplikacijom
 
-### 1.1.4 STRUKTURA DOKUMENTA
+### 1.1.4 Struktura dokumenta
 Nastavak dokumenta sadržava poglavlja: perspektiva proizvoda, funkcije proizvoda i karakteristike korisnika te će biti opisan detaljan prikaz funkcionalnosti.
 
-## 1.2 OPIS APLIKACIJE
-### 1.2.1 PERSPEKTIVA PROIZVODA
+## 1.2 Opis aplikacije
+### 1.2.1 Perspektiva proizvoda
 Aplikacija PharmaTech ovisna je o bazi podataka u kojoj se nalaze podaci poput naziva lijekova, potrebnih recepata, cijena, količina na zalihi, roka trajanja proizvoda, nabavne cijene itd. Baza podataka je nužna za svakodnevan rad aplikacije. Aktivnosti na aplikaciji od krajnjeg korisnika dovode do ažuriranja baze podataka. Ukoliko krajnji korisnik odluči pregledati popis lijekova, iz baze podataka povući će informacije o zahtjevu. Sam rad aplikacije oslanja se na bazu podataka, stoga je potrebno da je baza podataka kvalitetno osmišljena i napravljena.
 
-### 1.2.2 FUNKCIJE PROIZVODA
+### 1.2.2 Funkcije proizvoda
 Oznaka | Naziv | Kratki opis | Odgovorni član tima
 ------ | ----- | ----------- | -------------------
 F01 |Prijava  | Za pristup aplikaciji potrebno se autentificirati pomoću login funkcionalnosti. Korisnik se logira s podacima(korisničko ime i lozinka) koji su mu dodijeljeni od strane nadležne osobe. | Eva Oreški
@@ -38,15 +38,15 @@ F07 |Kreiranje računa  |Pomoću ove funkcionalnosti možemo kreirati račun tak
 F08 |Upravljanje zaposlenicima | Dodavanje novih zaposlenika/ ažuriranje podataka o zaposleniku.  | Dominik Škaro
 F09 |Izvješća | Izvješća o zaradi i prodanim lijekovima, statistika o stanju na zalihi. Račun će također biti u obliku izvješća i bit će omogućeno generiranje PDF-a. | Dominik Škaro
 
-### 1.2.3 KARAKTERISTIKE KORISNIKA
+### 1.2.3 Karakteristike korisnika
 U ovom su potpoglavlju opisane uloge za koje očekujemo da će koristiti aplikaciju PharmaTech, a to su zaposlenik ljekarne, u našem slučaju korisnik te voditelj ljekarne, odnosno administrator. Da bi mogli koristiti ostale funkcije aplikacije prvo se potrebno prijaviti u aplikaciju unosom korisničkog imena i lozinke. Autentifikacijom korisnika ili administratora otvara se mogućnost korištenja ostalih funkcionalnosti aplikacije, ovisno o ovlastima.
 -	Administrator: uloga u aplikaciji koja ima najveće ovlasti, a važno je napomenuti da ima sve ovlasti uloge niže razine (korisnik). Za razliku od korisnika, administrator ima ovlasti kreiranja inventurnog lista i narudžbenice. Ima pristup funkciji upravljanja zaposlenicima gdje može dodati novog zaposlenika i dodijeliti mu određene atribute te može ažurirati postojeće (promjena korisničkog imena, lozinke, statusa)
 -	Korisnik: uloga u aplikaciji čijim statusom upravlja administrator. Dok administrator može kreirati inventurni list i narudžbenicu, korisnik ih može samo čitati. Korisnik je zaposlenik ljekarne i mora biti iskusan i informatički pismen za upravljanjem aplikacije. Korisnik ima mogućnost prijave u aplikaciju, pregleda lijekova i njihova upravljanja (kreiranje, čitanje, ažuriranje i brisanje). Korisnik također ima mogućnost kreiranja primke u kojoj ručno uspoređuje artikle narudžbenice i primke. 
 
-### 1.2.4 POTREBNO ZNANJE ZA KORIŠTENJE APLIKACIJE
+### 1.2.4 Potrebno znanje za korištenje aplikacije
 Korištenje aplikacije PharmaTech od krajnjeg korisnika zahtijeva osnovna predznanja korištenja računala. Aplikacija i sam dizajn dovoljno su intuitivni i jednostavni za korištenje, a implementirana je i korisnička podrška, odnosno korisnička dokumentacija koja se smješta u sam programski proizvod i dostupna je tipkom F1, pri čemu se korisniku otvara ona dokumentacija koja se odnosi na kontekst u kojem je kliknut F1. Ukoliko krajnji korisnik i dalje ne može pronaći pomoć, pritiskom tipke F1 uz dokumentaciju prikazana je e-adresa korisničke službe putem koje se krajnji korisnik aplikacije može savjetovati o pomoći i daljnjem korištenju aplikacije.
 
-## 1.3 FUNKCIONALNI ZAHTJEVI
+## 1.3 Funkcionalni zahtjevi
 Identifikator | F01
 ------------- | ---
 Prijava i validacija korisnika | Funkcija zadužena za prijavu i validaciju korisnika u sustav. Prilikom pokretanja aplikacije potrebno se validirati. Validacija je moguća ukoliko se uneseno korisničko ime i lozinka poklapaju s onima u bazi podataka. Korisničko ime može se sastojati isključivo od slova, a lozinka se može sastojati od slova i brojeva. Ukoliko su uneseni krivi podaci, izbacuje se greška koja ukazuje na neuspješnost prijave, odnosno same validacije. 
