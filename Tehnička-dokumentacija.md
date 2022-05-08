@@ -159,11 +159,11 @@ Na dijagramu je prikazano međudjelovanje odnosno inetrakcija između sudionika 
 ### 2.1.5 Wireframes 
 Osim dijagrama i ERA modela za jasno shvaćanje ove, a i svake druge funkcionalnosti, napravljeni su wireframe-ovi formi koje će biti implementirane. One prate sve do sada objašnjeno. Prva forma je ‘Prijava’, a druga je ‘Glavna forma’. Ispod su wireframe-ovi koji ih predstavljaju.
 
-#### 2.1.5.1 Forma za prijavu 
+Forma za prijavu 
 
 [[https://github.com/foivz/pi22-eoreski-dskaro-hmiskic/blob/master/Documentation/wireframe_PrijavaForm.jpg|alt=wireframe-prijava]]
 
-#### 2.1.5.2 Forma Glavna forma
+Forma Glavna forma
 
 [[https://github.com/foivz/pi22-eoreski-dskaro-hmiskic/blob/master/Documentation/wireframe_GlavnaForm.jpg|alt=wireframe-glavna]]
 
@@ -192,11 +192,11 @@ Korisnik otvara formu za pregled lijekova nakon čega se dohvaća i prikazuje li
 ### 2.2.5 Wireframes
 Osim dijagrama i ERA modela za jasno shvaćanje ove, a i svake druge funkcionalnosti, napravljeni su wireframe-ovi formi koje će biti implementirane. One prate sve do sada objašnjeno. Prva forma je ‘Pregled lijekova’, a druga je ‘Detalji o lijeku’. Ispod su wireframe-ovi koji ih predstavljaju.
 
-#### 2.2.5.1 Forma Pregled lijekova
+Forma Pregled lijekova
 
 [[https://github.com/foivz/pi22-eoreski-dskaro-hmiskic/blob/master/Documentation/wireframe_pregled_lijekova.jpg|alt=wireframe-pregled-lijekova]]
 
-#### 2.2.5.2 Forma Detalji o lijeku
+Forma Detalji o lijeku
 
 [[https://github.com/foivz/pi22-eoreski-dskaro-hmiskic/blob/master/Documentation/wireframe_detalji_o_lijeku.jpg|alt=wireframe-detalji-lijek]]
 
@@ -226,14 +226,14 @@ Korisniku je prikazana lista lijekova u bazi podataka. Korisnik može odabrati j
 ### 2.3.5 Wireframes
 Osim dijagrama i ERA modela za jasno shvaćanje ove, a i svake druge funkcionalnosti, napravljeni su wireframe-ovi formi koje će biti implementirane. One prate sve do sada objašnjeno. Prva forma je ‘Pregled lijekova’, druga ‘Dodaj lijek’ i treća ‘Ažuriraj lijek’. Ispod su wireframe-ovi koji ih predstavljaju.
 
-#### 2.3.5.1 Forma Pregled lijekova
+Forma Pregled lijekova
 
 [[https://github.com/foivz/pi22-eoreski-dskaro-hmiskic/blob/master/Documentation/wireframe_pregled_lijekova.jpg|alt=wireframe-pregled-lijekova]]
 
-#### 2.3.5.2 Forma Dodaj lijek
+Forma Dodaj lijek
 
 [[https://github.com/foivz/pi22-eoreski-dskaro-hmiskic/blob/master/Documentation/wireframe_dodaj_lijek.jpg|alt=wireframe-dodaj-lijek]]
 
-#### 2.3.5.1 Forma Ažuriraj lijek
+Forma Ažuriraj lijek
 
 [[https://github.com/foivz/pi22-eoreski-dskaro-hmiskic/blob/master/Documentation/wireframe_azuriraj_lijek.jpg|alt=wireframe-azuriraj-lijek]]
