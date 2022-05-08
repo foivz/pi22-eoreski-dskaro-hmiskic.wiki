@@ -78,7 +78,6 @@ Prioritet [1-5] (1 najveći, 5 najmanji) | 3
 Identifikator | F05
 ------ | ---
 Narudžba lijekova | Funkcija zadužena za naručivanje lijekova, odnosno pregled narudžbi i kreiranje novih narudžbenica. Sustav će omogućiti pregled narudžbi kojima bi bili prikazani: ID narudžbe, datum, naručitelj i dobavljač, ali i stavke narudžbe ovisno o tome koja je narudžba s popisa forme trenutno odabrana. Sustav također omogućava kreiranje novih narudžbenica koje bi se popunjavale podacima o naručitelju, datumu, dobavljaču te dodavanje stavki (lijekova), njihovih naziva, količina i cijena. Na kraju ispunjavanja korisnik ima mogućnost brisanja svih unesenih stavki  ili njezinih ažuriranja(nakon popunjavanje svake korisničke kontrole za unos stavki ili nakon što su se unijele sve stavke).
-
 Obrazloženje | Zahtjev je potreban kako bi krajnji korisnik imao mogućnost pregleda izvršenih narudžbi te informacija o stavkama narudžbe, ali isto tako kreiranja nove narudžbenice preko koje bi naručivao lijekove.
 Način provjere | Zahtjev je ispunjen ukoliko se na glavnom izborniku pritiskom na tipku „Pregled narudžbi“ otvori forma s naslovom „Pregled narudžbi“ u kojemu se nalaze podaci o određenim narudžbama te ukoliko se pritiskom na tipku „Kreiraj narudžbenicu“ otvori nova forma čijim se ispunjavanjem u popis narudžbi doda novo ispunjena narudžba s točnim podacima.
 Prioritet [1-5] (1 najveći, 5 najmanji) | 3
@@ -86,7 +85,6 @@ Prioritet [1-5] (1 najveći, 5 najmanji) | 3
 Identifikator | F06
 ------ | ---
 Narudžba lijekova | Funkcija zadužena za zaprimanje novih lijekova u bazu podataka(to jest novih zaliha lijekova), odnosno pregled primki i kreiranje novih primki. Sustav će omogućiti pregled primki kojima bi bili prikazani: ID, datum, zaprimatelj i dobavljač, ali i stavke primke ovisno o tome koja je primka s popisa forme trenutno odabrana. Sustav također omogućava pregled postojećih narudžbenica i stavki narudžbenica koje korisniku služe za usporedbu s dodanim stavkama primke. Ukoliko se stavke narudžbenice i stavke primke poklapaju lijekove je potrebno zaprimiti pritiskom na tipku „Zaprimi“.
-
 Obrazloženje | Zahtjev je potreban kako bi krajnji korisnik imao mogućnost zaprimanja lijekova uspoređujući stavke postojeće narudžbenice i novo dodane stavke primke o nazivu lijeka s primljenom količinom.
 Način provjere | Zahtjev je ispunjen ukoliko se na glavnom izborniku pritiskom na tipku „Pregled primki“ otvori forma s naslovom „Pregled primki“ u kojemu se nalaze podaci o određenim primkama te ukoliko se pritiskom na tipku „Kreiraj primku“ otvori nova forma čijim se ispunjavanjem u popis primki doda novo ispunjena primka s točnim podacima.
 Prioritet [1-5] (1 najveći, 5 najmanji) | 3
