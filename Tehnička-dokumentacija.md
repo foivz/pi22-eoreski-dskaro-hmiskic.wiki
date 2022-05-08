@@ -124,7 +124,116 @@ Za izgled aplikacije koristit ćemo formalan stil. Glavna boja koja će biti uko
 
 # 2. Dizajn softverskog sustava
 
+Slika ispod prikazuje ERA dijagram cijele aplikacije na kojoj se nalazi 15 tablica. Postoje različite vrste veza među tablicama koje će naknadno biti objašnjene.
 
+[[https://github.com/foivz/pi22-eoreski-dskaro-hmiskic/blob/master/Documentation/ERA_PharmaTech.png|alt=era-pharmatech]]
 
+Slika ispod prikazuje Use Case dijagram koji prikazuje slučajeve korištenja za cijelu aplikaciju. Postoje dvije uloge: korisnik i administrator. Korisnik predstavlja običnog zaposlenika ljekarne, dok administrator predstavlja voditelja ljekarne. U daljnjem tekstu bit će detaljnije opisani slučajevi korištenja.
 
+[[https://github.com/foivz/pi22-eoreski-dskaro-hmiskic/blob/master/Documentation/UseCase_PharmaTech.png|alt=usecase-pharmatech]]
 
+## 2.1 Prijava
+U sljedećim će potpoglavljima detaljnije biti objašnjena funkcionalnost „Prijava“.
+Prilikom pokretanja aplikacije prva forma koja se otvara je ona za prijavu korisnika u sustav. Ukoliko su upisani podaci ispravni, aplikacija preusmjerava korisnika na glavnu formu aplikacije na kojoj korisnik može birati dostupne funkcionalnosti.  S obzirom na unesene podatke(korisničko ime i lozinka) aplikacija određuje ulogu osobe koja se prijavila te se na temelju te uloge određuje koje funkcionalnosti su dostupne određenom korisniku. Ukoliko su upisani podaci neispravni, ispisuje se poruka koja obavještava korisnika o pogrešno unesenim podacima.
+
+### 2.1.1 ERA dijagram
+Funkcionalnost prijava koristi tri tablice – status, zaposlenik i uloga. Ove tablice su potrebne jer pri prijavljivanju aplikacija mora znati tko se prijavljuje odnosno koje funkcionalnosti su omogućene na temelju uloge korisnika. Tablice status i uloga su povezane s tablicom zaposlenik preko veze jedan naprema više.
+
+[[https://github.com/foivz/pi22-eoreski-dskaro-hmiskic/blob/master/Documentation/ERA_prijava.png|alt=era-prijava]]
+
+### 2.1.2 Dijagram klasa
+Dijagram klasa za funkcionalnost Prijava se sastoji od klasa Zaposlenik i Autentifikator te forma GlavnaForm i PrijavaForm. Prikazani su svi atributi i operacije koje će biti implementirane na istima.
+
+[[https://github.com/foivz/pi22-eoreski-dskaro-hmiskic/blob/master/Documentation/dijagram_klasa_prijava.png|alt=dijagram-klasa-prijava]]
+
+### 2.1.3 Use Case dijagram 
+Prikazan je Use Case dijagram za funkcionalnost prijava. Admin ima pristup svim funkcionalnostima kojima korisnik ima pristup.
+
+[[https://github.com/foivz/pi22-eoreski-dskaro-hmiskic/blob/master/Documentation/usecase_prijava.png|alt=usecase-prijava]]
+
+### 2.1.4 Dijagram slijeda
+Na dijagramu je prikazano međudjelovanje odnosno inetrakcija između sudionika (korisnika, klasa i baze podataka). Korisnik na početku unosi korisničko ime i lozinku te stišće na gumb Prijava. Zatim klasa Autentifikator vrši provjeru podataka koje je korisnik upisao tako da se šalje upit u bazu podataka koja vraća listu svih korisnika te njih uspoređuje s unesenim podacima iz forme za prijavu. Ukoliko klasa pronađe korisničko ime i lozinku koja se podudara s onima s forme, korisnika se proslijeđuje na glavnu formu aplikacije. U suprotnom se ispisuje poruka greške. 
+
+[[https://github.com/foivz/pi22-eoreski-dskaro-hmiskic/blob/master/Documentation/Prijava_SD.png|alt=sd-prijava]]
+
+### 2.1.5 Wireframes 
+Osim dijagrama i ERA modela za jasno shvaćanje ove, a i svake druge funkcionalnosti, napravljeni su wireframe-ovi formi koje će biti implementirane. One prate sve do sada objašnjeno. Prva forma je ‘Prijava’, a druga je ‘Glavna forma’. Ispod su wireframe-ovi koji ih predstavljaju.
+
+#### 2.1.5.1 Forma za prijavu 
+
+[[https://github.com/foivz/pi22-eoreski-dskaro-hmiskic/blob/master/Documentation/wireframe_PrijavaForm.jpg|alt=wireframe-prijava]]
+
+#### 2.1.5.2 Forma Glavna forma
+
+[[https://github.com/foivz/pi22-eoreski-dskaro-hmiskic/blob/master/Documentation/wireframe_GlavnaForm.jpg|alt=wireframe-glavna]]
+
+## 2.2 Pregled lijekova
+U sljedećim će potpoglavljima detaljnije biti objašnjena funkcionalnost „Pregled lijekova“.
+### 2.2.1 ERA dijagram
+Funkcionalnost pregled lijekova koristi jednu tablicu – lijek. Tablica se sastoji od potrebnih atributa koji se uzimaju kako bi prikazali određene podatke o lijeku.
+
+[[https://github.com/foivz/pi22-eoreski-dskaro-hmiskic/blob/master/Documentation/ERA_pregled%20lijekova.png|alt=era-pregled-lijekova]]
+
+### 2.2.2 Dijagram klasa
+Dijagram klasa prikazuje klasu Lijek i formu PregledLijekovaForm. U klasama se nalaze atributi i operacije potrebne za realiziranje funkcionalnosti za pregled lijekova. Klase su povezane vezom asocijacije.
+
+[[https://github.com/foivz/pi22-eoreski-dskaro-hmiskic/blob/master/Documentation/dijagram_klasa_lijekovi.png|alt=dijagram-klasa-pregled-lijekova]]
+
+### 2.2.3 UseCase dijagram
+Prikazan je Use Case dijagram, dijagram slučajeva korištenja,  za pregled lijekova. Admin ima pristup svim funkcionalnostima kojima ima pristup i korisnik. Slučaj korištenja pregled lijekova je proširen ekstenzijama za pretragu lijekova, filtriranje lijekova i sortiranje lijekova.
+
+[[https://github.com/foivz/pi22-eoreski-dskaro-hmiskic/blob/master/Documentation/usecase_pregled_lijekova.png|alt=usecase-pregled-lijekova]]
+
+### 2.2.4 Dijagram aktivnosti
+Korisnik otvara formu za pregled lijekova nakon čega se dohvaća i prikazuje lista lijekova. Ova funkcionalnost obuhvaća mogućnost pretrage lijekova, njihovo sortiranje i filtriranje te opciju da se pregledaju detalji o lijeku koji nisu prikazani na početnom pregledu lijekova. Lijekovi se mogu sortirati uzlazno ili silazno po nazivu, a filtrirati se mogu na temelju toga je li potreban recept ili ne. Za detaljan pregled lijekova korisnik treba dva puta kliknuti na lijek u formi te se nakon toga otvara forma koja prikazuje detaljnije informacije o lijeku.
+
+[[https://github.com/foivz/pi22-eoreski-dskaro-hmiskic/blob/master/Documentation/Pregled_lijekova_AD.png|alt=ad-pregled-lijekova]]
+
+### 2.2.5 Wireframes
+Osim dijagrama i ERA modela za jasno shvaćanje ove, a i svake druge funkcionalnosti, napravljeni su wireframe-ovi formi koje će biti implementirane. One prate sve do sada objašnjeno. Prva forma je ‘Pregled lijekova’, a druga je ‘Detalji o lijeku’. Ispod su wireframe-ovi koji ih predstavljaju.
+
+#### 2.2.5.1 Forma Pregled lijekova
+
+[[https://github.com/foivz/pi22-eoreski-dskaro-hmiskic/blob/master/Documentation/wireframe_pregled_lijekova.jpg|alt=wireframe-pregled-lijekova]]
+
+#### 2.2.5.2 Forma Detalji o lijeku
+
+[[https://github.com/foivz/pi22-eoreski-dskaro-hmiskic/blob/master/Documentation/wireframe_detalji_o_lijeku.jpg|alt=wireframe-detalji-lijek]]
+
+## 2.3 Upravljanje lijekovima
+U sljedećim će potpoglavljima detaljnije biti objašnjena funkcionalnost „Upravljanje lijekovima“.
+
+### 2.3.1 ERA dijagram
+Funkcionalnost upravljanje lijekovima koristi tri tablice – lijek, lijeci i simptom. Tablice lijek i simptom su povezane preko tablice lijeci, koja se sastoji od dvokomponentnih primarnih ključeva id_lijek i id_simptom, kako bi se stvorila veza više naprema više. Nadalje, veze označavaju da jedan lijek može liječiti više simptoma te jedan simptom može liječiti više lijekova.
+
+[[https://github.com/foivz/pi22-eoreski-dskaro-hmiskic/blob/master/Documentation/ERA_upravljanje_lijekovima.png|alt=era-upravljanje-lijekovima]]
+
+### 2.3.2 Dijagram klasa
+Na dijagramu su prikazane klase Lijek, Lijeci i Simptom te klase formi PregledLijekovaForm, DodajLijekForm, DetaljiLijekaForm i AžurirajLijekForm. U svakoj klasi su prikazani atributi i operacije koje se koriste za realizaciju funkcionalnosti upravljanje lijekovima. Klase formi su povezane agregacijom dok su klase Lijek, Lijeci i Simptom povezane asoscijacijom (1 naprema više).
+
+[[https://github.com/foivz/pi22-eoreski-dskaro-hmiskic/blob/master/Documentation/dijagram_klasa_upravljanje_lijekovima.png|alt=dijagram-klasa-upravljanje-lijekovima]]
+
+### 2.3.3 Use Case dijagram
+Prikazan je Use Case dijagram,to jest dijagram slučajeva korištenja, za upravljanje lijekovima. Admin ima pristup svim funkcionalnostima kao i korisnik. Korisnik komunicira s mogućim funkcionalnostima (dodavanje, ažuriranje i brisanje lijekova) preko gumbova za izvršavanje određenih funkcionalnosti, to jest slučajeva korištenja.
+
+[[https://github.com/foivz/pi22-eoreski-dskaro-hmiskic/blob/master/Documentation/usecase_upravljanje_lijekovima.png|alt=usecase-upravljanje-lijekovima]]
+
+### 2.3.4 Dijagram aktivnosti
+Korisniku je prikazana lista lijekova u bazi podataka. Korisnik može odabrati jednu od CRUD operacija-dodavanje novog lijeka, ažuriranje odabranog lijeka ili brisanje odabranog lijeka. Odabirom funkcionalnosti za dodavanje ili ažuriranje lijeka otvara se forma za željenu operaciju. Ukoliko korisnik odustane od odabrane funkcionalnosti, klikom gumba zatvara se forma te se podaci ne spremaju. Kako bi se kreirao novi lijek korisnik na određenoj formi treba kliknuti na gumb Dodaj dok za ažuriranje podataka o lijeku je potrebno na određenoj formi kliknuti na gumb Ažuriraj. Klikom na gumb Zatvori i na gumb Dodaj/Ažuriraj zatvara se novootvorena forma te se spremaju podaci ukoliko je tako naređeno.
+
+[[https://github.com/foivz/pi22-eoreski-dskaro-hmiskic/blob/master/Documentation/upravljanje_lijekovima_AD.png|alt=ad-upravljanje-lijekovima]]
+
+### 2.3.5 Wireframes
+Osim dijagrama i ERA modela za jasno shvaćanje ove, a i svake druge funkcionalnosti, napravljeni su wireframe-ovi formi koje će biti implementirane. One prate sve do sada objašnjeno. Prva forma je ‘Pregled lijekova’, druga ‘Dodaj lijek’ i treća ‘Ažuriraj lijek’. Ispod su wireframe-ovi koji ih predstavljaju.
+
+#### 2.3.5.1 Forma Pregled lijekova
+
+[[https://github.com/foivz/pi22-eoreski-dskaro-hmiskic/blob/master/Documentation/wireframe_pregled_lijekova.jpg|alt=wireframe-pregled-lijekova]]
+
+#### 2.3.5.2 Forma Dodaj lijek
+
+[[https://github.com/foivz/pi22-eoreski-dskaro-hmiskic/blob/master/Documentation/wireframe_dodaj_lijek.jpg|alt=wireframe-dodaj-lijek]]
+
+#### 2.3.5.1 Forma Ažuriraj lijek
+
+[[https://github.com/foivz/pi22-eoreski-dskaro-hmiskic/blob/master/Documentation/wireframe_azuriraj_lijek.jpg|alt=wireframe-azuriraj-lijek]]
