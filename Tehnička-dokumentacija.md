@@ -1,4 +1,3 @@
-# Sadržaj
 
 
 # 1. Specifikacija zahtjeva
