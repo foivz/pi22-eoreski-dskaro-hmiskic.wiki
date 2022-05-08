@@ -123,6 +123,12 @@ Za izgled aplikacije koristit ćemo formalan stil. Glavna boja koja će biti uko
 
 # 2. Dizajn softverskog sustava
 
+Svaki član tima odgovoran je za određeni dio dizajna softverskog sustava navedenog u README.md.
+- Eva Oreški: Prijava, Pregled lijekova, Upravljanje lijekovima
+- Hana Miškić: Inventura, Narudžba lijekova, Zaprimanje lijekova
+- Dominik Škaro: Kreiranje računa, Upravljanje zaposlenicima, Izvješća
+
+
 Slika ispod prikazuje ERA dijagram cijele aplikacije na kojoj se nalazi 15 tablica. Postoje različite vrste veza među tablicama koje će naknadno biti objašnjene.
 
 [[https://github.com/foivz/pi22-eoreski-dskaro-hmiskic/blob/master/Documentation/ERA_PharmaTech.png|alt=era-pharmatech]]
