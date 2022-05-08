@@ -68,5 +68,27 @@ Obrazloženje | Zahtjev je potreban kako bi krajnji korisnik znao detaljnije inf
 Način provjere | Zahtjev je ispunjen ukoliko se ispune svi navedeni uvjeti: 1. Dodavanje lijeka – dio je zadovoljavajući ukoliko se s forme „Pregled lijekova“ pritiskom na tipku „Dodaj lijek“ otvori forma „Dodaj lijek“ te ukoliko se s forme „Dodaj lijek“ ispunjavanjem navedenih tekstualnih polja i pritiskom na tipku „Dodaj“ ažurira popis lijekova na formi „Pregled lijekova“ s novo dodanim lijekom. 2. Čitanje lijeka – dio je zadovoljavajući ukoliko se dvostrukim klikom na određeni lijek u formi „Pregled lijekova“ pojavi nova forma „Detalji o lijeku“ s podacima o odabranom lijeku. 3. Ažuriranje lijeka – dio je zadovoljavajući ukoliko se s forme „Pregled lijekova“ pritiskom na tipku „Ažuriraj lijek“ otvori forma „Ažuriraj lijek“ te ukoliko se pritiskom na tipku „Ažuriraj“ unutar forme „Ažuriraj lijek“ ažuriraju podaci i informacije o lijeku iz forme „Detalji o lijeku“. 4. Brisanje lijeka - dio je zadovoljavajući ukoliko se na formi „Pregled lijekova“ iz popisa lijekova klikom miša odabere lijek te se on obriše iz iste tablice pritiskom na tipku „Izbriši lijek“.
 Prioritet [1-5] (1 najveći, 5 najmanji) | 2
 
+Identifikator | F04
+------ | ---
+Inventura | Funkcija zadužena za pregled inventura i kreiranje inventurnih listova. Iz glavnog izbornika klikom na gumb „Pregled inventura“ otvara se forma „Pregled inventura“ u kojoj je moguće vidjeti popis inventura, datum njihove provedbe i tko je inventuru proveo te stavke inventura ovisno o tome koja je trenutačno odabrana inventura. Omogućeno je kreiranje inventurnog lista pritiskom na tipku „Kreiraj inventurni list“ u koju bi se unosili podaci o tome tko provodi inventuru, stavke inventure i njihov naziv, količina te stvarna količina.
+Obrazloženje | Zahtjev je potreban kako bi krajnji korisnik imao informacije o pregledu inventura i o tome tko ih je pregledavao te količine na skladištu na datum pregledavanja, ali i za kreiranje novog inventurnog lista.
+Način provjere | Zahtjev je ispunjen ukoliko se na glavnom izborniku pritiskom na tipku „Pregled inventura“ otvori forma s naslovom „Pregled inventura“ u kojoj se nalaze podaci o provedenim inventurama te ukoliko se pritiskom na tipku „Kreiraj inventurni list“ otvori nova forma u kojoj je moguće dodavati stavke inventure na određeni datum i obrisati ju ili ažurirati.
+Prioritet [1-5] (1 najveći, 5 najmanji) | 3
+
+Identifikator | F05
+------ | ---
+Narudžba lijekova | Funkcija zadužena za naručivanje lijekova, odnosno pregled narudžbi i kreiranje novih narudžbenica. Sustav će omogućiti pregled narudžbi kojima bi bili prikazani: ID narudžbe, datum, naručitelj i dobavljač, ali i stavke narudžbe ovisno o tome koja je narudžba s popisa forme trenutno odabrana. Sustav također omogućava kreiranje novih narudžbenica koje bi se popunjavale podacima o naručitelju, datumu, dobavljaču te dodavanje stavki (lijekova), njihovih naziva, količina i cijena. Na kraju ispunjavanja korisnik ima mogućnost brisanja svih unesenih stavki  ili njezinih ažuriranja(nakon popunjavanje svake korisničke kontrole za unos stavki ili nakon što su se unijele sve stavke).
+
+Obrazloženje | Zahtjev je potreban kako bi krajnji korisnik imao mogućnost pregleda izvršenih narudžbi te informacija o stavkama narudžbe, ali isto tako kreiranja nove narudžbenice preko koje bi naručivao lijekove.
+Način provjere | Zahtjev je ispunjen ukoliko se na glavnom izborniku pritiskom na tipku „Pregled narudžbi“ otvori forma s naslovom „Pregled narudžbi“ u kojemu se nalaze podaci o određenim narudžbama te ukoliko se pritiskom na tipku „Kreiraj narudžbenicu“ otvori nova forma čijim se ispunjavanjem u popis narudžbi doda novo ispunjena narudžba s točnim podacima.
+Prioritet [1-5] (1 najveći, 5 najmanji) | 3
+
+Identifikator | F06
+------ | ---
+Narudžba lijekova | Funkcija zadužena za zaprimanje novih lijekova u bazu podataka(to jest novih zaliha lijekova), odnosno pregled primki i kreiranje novih primki. Sustav će omogućiti pregled primki kojima bi bili prikazani: ID, datum, zaprimatelj i dobavljač, ali i stavke primke ovisno o tome koja je primka s popisa forme trenutno odabrana. Sustav također omogućava pregled postojećih narudžbenica i stavki narudžbenica koje korisniku služe za usporedbu s dodanim stavkama primke. Ukoliko se stavke narudžbenice i stavke primke poklapaju lijekove je potrebno zaprimiti pritiskom na tipku „Zaprimi“.
+
+Obrazloženje | Zahtjev je potreban kako bi krajnji korisnik imao mogućnost zaprimanja lijekova uspoređujući stavke postojeće narudžbenice i novo dodane stavke primke o nazivu lijeka s primljenom količinom.
+Način provjere | Zahtjev je ispunjen ukoliko se na glavnom izborniku pritiskom na tipku „Pregled primki“ otvori forma s naslovom „Pregled primki“ u kojemu se nalaze podaci o određenim primkama te ukoliko se pritiskom na tipku „Kreiraj primku“ otvori nova forma čijim se ispunjavanjem u popis primki doda novo ispunjena primka s točnim podacima.
+Prioritet [1-5] (1 najveći, 5 najmanji) | 3
 
 
