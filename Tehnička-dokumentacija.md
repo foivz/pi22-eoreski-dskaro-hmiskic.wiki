@@ -351,6 +351,9 @@ Forma Zaprimanje lijekova
 
 [[https://github.com/foivz/pi22-eoreski-dskaro-hmiskic/blob/master/Documentation/wireframe_zaprimanje.jpg |alt=Wireframe zaprimanje]]
 
+## 2.10 Rad s bazom
+Baza podataka za aplikaciju PharmTech je sastavljena od 15 entiteta koji su nastali analizom rada ljekarne te između entiteta postoje veze 1:N i M:N.   Potrebno je da je sama baza podataka minimalno u 3NF-u zbog manjka anomalija pri unosu, ažuriranju i brisanju te jamči očuvanje funkcionalne ovisnosti. Baza podataka je implementirana u Microsoft SQL Serveru i kako bi pristupili bazi podataka u samoj aplikaciji koristi se ORM alat ADO.NET Entity Framework. ORM alat omogućava apstrahiranje baze podataka, tako da će se raditi s konceptualnim modelom.
+
 
 
 
