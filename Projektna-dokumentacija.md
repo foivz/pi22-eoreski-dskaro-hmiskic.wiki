@@ -18,21 +18,21 @@ Varaždin, 2022.
 
 # Sadržaj
 
-[1. Metodološki pristup](#Metodološki-pristup)
+[1. Metodološki pristup](#1.-Metodološki-pristup)
 
-[2. Terminski plan projekta](#Terminski-plan-projekta)
+[2. Terminski plan projekta](#2.-Terminski-plan-projekta)
 
-[2.1 Resursi](#Resursi)
+[2.1 Resursi](#2.1.-Resursi)
 
-[2.2 Popis aktivnosti](#Popis-aktivnosti)
+[2.2 Popis aktivnosti](#2.2-Popis-aktivnosti)
 
-[2.3 Gantogram](#Gantogram)
+[2.3 Gantogram](#2.3-Gantogram)
 
-[3. Zaduženja članova tima](#Zaduženja-članova-tima)
+[3. Zaduženja članova tima](#3.-Zaduženja-članova-tima)
 
-[4. Izračun troškova](#Izračun-troškova)
+[4. Izračun troškova](#4.-Izračun-troškova)
 
-[5. Ponuda naručitelja](#Ponuda-naručitelja)
+[5. Ponuda naručitelja](#5.-Ponuda-naručitelja)
 
 # 1. Metodološki pristup
 Za potrebu izrade ovog projekta odabran je vodopadni način razvoja softvera u kojemu ćemo raščlaniti projektne aktivnosti na određene faze. Smatramo da je vodopadni način najbolja opcija za izradu ovog projekta jer omogućuje povratak na prethodne faze te omogućuje isporuku svake realizirane faze.
