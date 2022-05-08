@@ -351,6 +351,104 @@ Forma Zaprimanje lijekova
 
 [[https://github.com/foivz/pi22-eoreski-dskaro-hmiskic/blob/master/Documentation/wireframe_zaprimanje.jpg |alt=Wireframe zaprimanje]]
 
+## 2.7 Kreiranje računa
+U sljedećim će potpoglavljima detaljnije biti objašnjena funkcionalnost „Kreiranje računa“.
+
+### 2.7.1 ERA dijagram
+Označeni dio ERA dijagrama predstavlja ERA dijagram za funkcionalnost „Kreiranje računa“, a označene tablice dio su dijagrama koji se koristi pri izvršavanju te funkcionalnosti. To su tablice: lijek, stavka_racuna, racun i zaposlenik. Tablice lijek i stavka_racuna povezane su vezom 1:n, jer jedan lijek može biti na više stavki računa.  Jedan račun može imati više stavki računa, stoga je tablica racun s tablicom staka_racuna povezana vezom 1:n. Svaki zaposlenik može kreirati više računa, ali jedan račun može kreirati samo jedan zaposlenik.
+
+[[https://github.com/foivz/pi22-eoreski-dskaro-hmiskic/blob/master/Documentation/ERA_SKARO_kreiranje_racun.png |alt=ERA kreiranje računa]]
+
+### 2.7.2 Dijagram klasa
+Slika ispod prikazuje dijagram klasa koje se koriste pri implementaciji funkcionalnosti „Kreiranje računa“. Na dijagramu su prikazane klase koje su napravljene za implementaciju funkcije i u kojima su prikazani svi atributi i operacije potrebne za realiziranje funkcionalnosti. Prikazane su klase: KreirajRacunForm koja je agregacijom spojena s formom Racun koja je asocijacijom spojena s klasom Zaposlenik te kompozicijom s klasom StavkaRacuna. Klasa StavkaRacuna asocijacijom je spojena s klasom Lijek.
+
+[[https://github.com/foivz/pi22-eoreski-dskaro-hmiskic/blob/master/Documentation/skaro_dijagram_kasa_racun.png |alt=Dijagram klasa kreiranje računa]]
+
+### 2.7.3 Use Case dijagram
+Slika ispod prikazuje dijagram slučajeva korištenja. Na dijagramu je vidljivo da korisnik (običan zaposlenik) može kreirati račun za kupca u ljekarni. Važno je napomenuti da tu funkciju može obaviti i administrator.
+
+[[https://github.com/foivz/pi22-eoreski-dskaro-hmiskic/blob/master/Documentation/usecase_ra%C4%8Dun.png |alt=Use Case kreiranje računa]]
+
+### 2.7.4 Dijagram aktivnosti
+Slika ispod prikazuje dijagram aktivnosti napravljen za funkcionalnost kreiranja računa. Na dijagramu postoje dva swimlane-a: korisnik te sama aplikacija PharmaTech. Za ovu aktivnost postoji implementirana jedna forma, a otvara se preko glavnog izbornika. Postoje dva završna čvora do kojih će aktivnost doći, a ostvaruju se: ukoliko korisnik odluči zatvoriti prozor forme preko aktivnosti zatvori formu te ukoliko korisnik odluči izdati račun preko aktivnosti izdaj račun.
+
+[[https://github.com/foivz/pi22-eoreski-dskaro-hmiskic/blob/master/Documentation/skaro_racunN_activity.vpd.png |alt=AD kreiranje računa]]
+
+### 2.7.5 Wireframes
+Osim dijagrama i ERA modela za jasno shvaćanje ove, a i svake druge funkcionalnosti, napravljen je wireframe forme koja će biti implementirana. Ona prati sve do sada objašnjeno. Naziv forme je ‘Kreiraj račun’. Ispod je wireframe koji ju predstavlja.
+
+Forma Kreiraj račun
+
+[[https://github.com/foivz/pi22-eoreski-dskaro-hmiskic/blob/master/Documentation/wireframe_kreiraj_racun.jpg |alt=Wireframe kreiraj računa]]
+
+## 2.8 Upravljanje zaposlenicima
+U sljedećim će potpoglavljima detaljnije biti objašnjena funkcionalnost „Kreiranje računa“.
+
+### 2.8.1 ERA dijagram
+Funkcionalnost pregled zaposlenika koristi tri tablice – status, zaposlenik i uloga. Tablice su potrebne jer admin ima mogućnosti pregleda zaposlenika i dodavanja novog zaposlenika, ali i mogućnost ažuriranja postojećeg zaposlenika. Tablica status zaposelnika dodana je kako bi se održala temporalnost baze podataka. Ako neka osoba više nije zaposlenik ljekarne, umjesto da se obriše, što bi moglo napraviti probleme u bazi kod svi onih drugih tablica koje su povezane s zaposlenikom (narudžbenica, primka…), njezin status će se samo postaviti na bivši zaposlenik, umjesto aktivni.
+
+[[https://github.com/foivz/pi22-eoreski-dskaro-hmiskic/blob/master/Documentation/ERA_ZAPOSLENIK.png |alt=ERA upravljanje zaposlenicima]]
+
+### 2.8.2 Dijagram klasa
+Forma PregledZaposlenika koristi podatke iz klase zaposlenik te su one spojene asocijacijom. U njima su zapisani svi potrebni atributi i potrebne operacije za realiziranje funkcionalnosti. Također su prikazane klase formi DodajZaposlenikaForm i AžurirajZaposlenikaForm. One su spojene s primarnom formom za pregled zaposlenika vezom agregacije.
+
+[[https://github.com/foivz/pi22-eoreski-dskaro-hmiskic/blob/master/Documentation/preglde_zaposlenika_dijagram_klasa.png |alt=ERA upravljanje zaposlenicima]]
+
+### 2.8.3 Use Case dijagram
+Sljedeći dijagram koji ću koristiti za detaljniji opis ove funkcionalnosti je Use Case dijagram, to jest dijagram slučajeva korištenja. Kao što se vidi na dijagramu pristup slučajevima korištenja koji su implementirani za ovu funkcionalnost ima samo admin. On može pregledati popis svi zaposlenika zajedno s podacima o njima. Druga dva omogućena slučaja su: dodavanje zaposlenika i ažuriranje.
+
+[[https://github.com/foivz/pi22-eoreski-dskaro-hmiskic/blob/master/Documentation/usecase_upravljanje_zaposlenicima.png |alt=use Case upravljanje zaposlenicima]]
+
+### 2.8.4 Dijagram slijeda
+Na dijagramu je prikazana interakcija između sudionika, odnosno korisnika, klasa i baze podataka. Korisnik na početku otvara formu za pregled zaposlenika te se iz baze podataka preko SQL upita dohvaća lista zaposlenika. Koristeći klase formi za dodavanje i ažuriranje zaposlenika te klase Zaposlenik moguće je u bazu podataka SQL upitom u listu zaposlenika dodati novog zaposlenika ili ažurirati postojećeg, ovisno o slijedu kojeg krajnji korisnik odabere i koje forme koristi.
+
+[[https://github.com/foivz/pi22-eoreski-dskaro-hmiskic/blob/master/Documentation/Slijed_Skaro.png |alt=Dijagram slijeda upravljanje zaposlenicima]]
+
+### 2.8.5 Dijagram aktivnosti
+Kada admin otvori formu za upravljanje zaposlenicima dohvaćaju se podaci i ispisuje se lista zaposlenika. Admin zatim može dodati novog zaposlenika klikom na gumb Dodaj zaposlenika ili može ažurirati odabranog zaposlenika. U oba slučaja otvaraju se nove forme u koje admin upisuje/mijenja podatke nakon čega može spremiti promjene koje zatim djeluju na bazu podataka. Ako admin želi odustati od započete radnje klikom na gumb Odustani se zatvara forma te se podaci ne spremaju.
+
+[[https://github.com/foivz/pi22-eoreski-dskaro-hmiskic/blob/master/Documentation/pregled_zaposlenika_AD.png |alt=use Case upravljanje zaposlenicima]]
+
+### 2.8.6 Wireframes
+Osim dijagrama i ERA modela za jasno shvaćanje ove, a i svake druge funkcionalnosti, napravljeni su wireframe-ovi formi koje će biti implementirane. One prate sve do sada objašnjeno. Prva forma je ‘Pregled zaposlenika’, druga ‘Ažuriraj zaposlenika’, a treća ‘Dodaj zaposlenika’. Ispod su wireframe-ovi koji ih predstavljaju.
+
+Forma pregled zaposlenika:
+
+[[https://github.com/foivz/pi22-eoreski-dskaro-hmiskic/blob/master/Documentation/wireframe_pregled_zaposlenika.jpg |alt=Forma pregled zaposlenika]]
+
+Forma ažuriraj zaposlenika:
+
+[[https://github.com/foivz/pi22-eoreski-dskaro-hmiskic/blob/master/Documentation/wireframe_a%C5%BEuriraj_zaposlenika.jpg |alt=Forma ažuriraj zaposlenika]]
+
+Forma Dodaj zaposlenika:
+
+[[https://github.com/foivz/pi22-eoreski-dskaro-hmiskic/blob/master/Documentation/wireframe_dodaj_zaposlenika.jpg |alt=Forma dodaj zaposlenika]]
+
+## 2.9 Izvješća
+U sljedećim će potpoglavljima detaljnije biti objašnjena funkcionalnost „Izvješća“.
+
+### 2.9.1 ERA dijagram
+Prikazano je šest tablica koje se koriste za realiziranje funkcionalnosti Izvješća. Podaci iz tablica se koriste za izračun tjednih i mjesečnih zarada, prikaz stanja na zalihama koje će se dohvaćati preko tablice lijek te prikaz najprodavanijih lijekova koji će se dohvaćati preko tablice račun. Podaci iz tablice račun se također koriste za generiranje PDF-a.
+
+[[https://github.com/foivz/pi22-eoreski-dskaro-hmiskic/blob/master/Documentation/ERA_SKARO_izvjesca.png |alt=ERA izvješće]]
+
+### 2.9.2 Dijagram klasa
+Na dijagramu se vide klase lijek i racun te klase forme IzvješćaForm. Klase se koriste za generiranje PDF-a računa te za prikaz izvješća, tj. statistike. U klasama su napisani atributi i operacije koje će se koristiti za isto. Klase su povezane vezom asocijacije.
+
+[[https://github.com/foivz/pi22-eoreski-dskaro-hmiskic/blob/master/Documentation/dijagramklasa_izvje%C5%A1%C4%87e.png |alt=Dijagram klasa izvješće]]
+
+### 2.9.3 Use Case dijagram
+Sljedeći dijagram koji je priložen je dijagram slučajeva korištenja. Služi za detaljniji opis ove funkcionalnosti. Kao što se vidi na dijagramu pristup slučajevima korištenja koji su implementirani za ovu funkcionalnost imaju i korisnik i admin. Mogu pregledati statistike o zaradi, najprodavanijim lijekovima te stanju na zalihi. To su tri slučaja korištenja. Također, ovdje je omogućen i pregled svih računa čija je ekstenzija slučaj korištenja generiranje PDF-a.
+
+[[https://github.com/foivz/pi22-eoreski-dskaro-hmiskic/blob/master/Documentation/skaro_mali_izvjesca_usecase.png |alt=Use Case dijagram izvješće]]
+
+### 2.9.4 Wireframes
+Osim dijagrama i ERA modela za jasno shvaćanje ove, a i svake druge funkcionalnosti, napravljen je wireframe forme koja će biti implementirana. Ona prati sve do sada objašnjeno. Naziv forme je ‘Izvješća’. Ispod je wireframe koji ju predstavlja.
+
+Forma izvješća:
+
+[[https://github.com/foivz/pi22-eoreski-dskaro-hmiskic/blob/master/Documentation/wireframe_izvjesce.jpg |alt=Wireframes izvješće]]
+
 ## 2.10 Rad s bazom
 Baza podataka za aplikaciju PharmTech je sastavljena od 15 entiteta koji su nastali analizom rada ljekarne te između entiteta postoje veze 1:N i M:N.   Potrebno je da je sama baza podataka minimalno u 3NF-u zbog manjka anomalija pri unosu, ažuriranju i brisanju te jamči očuvanje funkcionalne ovisnosti. Baza podataka je implementirana u Microsoft SQL Serveru i kako bi pristupili bazi podataka u samoj aplikaciji koristi se ORM alat ADO.NET Entity Framework. ORM alat omogućava apstrahiranje baze podataka, tako da će se raditi s konceptualnim modelom.
 
