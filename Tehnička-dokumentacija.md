@@ -211,7 +211,7 @@ U sljedećim će potpoglavljima detaljnije biti objašnjena funkcionalnost „Up
 ### 2.3.1 ERA dijagram
 Funkcionalnost upravljanje lijekovima koristi tri tablice – lijek, lijeci i simptom. Tablice lijek i simptom su povezane preko tablice lijeci, koja se sastoji od dvokomponentnih primarnih ključeva id_lijek i id_simptom, kako bi se stvorila veza više naprema više. Nadalje, veze označavaju da jedan lijek može liječiti više simptoma te jedan simptom može liječiti više lijekova.
 
-[[https://github.com/foivz/pi22-eoreski-dskaro-hmiskic/blob/master/Documentation/ERA_upravljanje_lijekovima.png|alt=era-upravljanje-lijekovima]]
+[[https://github.com/foivz/pi22-eoreski-dskaro-hmiskic/blob/master/Documentation/ERA_pregled%20lijekova.png|alt=era-upravljanje-lijekovima]]
 
 ### 2.3.2 Dijagram klasa
 Na dijagramu su prikazane klase Lijek, Lijeci i Simptom te klase formi PregledLijekovaForm, DodajLijekForm, DetaljiLijekaForm i AžurirajLijekForm. U svakoj klasi su prikazani atributi i operacije koje se koriste za realizaciju funkcionalnosti upravljanje lijekovima. Klase formi su povezane agregacijom dok su klase Lijek, Lijeci i Simptom povezane asoscijacijom (1 naprema više).
