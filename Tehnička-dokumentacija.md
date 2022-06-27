@@ -258,7 +258,7 @@ Na sljedećoj slici prikazan je dijagram klasa koje se koriste pri obavljanju in
 ### 2.4.3 Use Case dijagram
 Za daljni opis ove funkcionalnosti koristit ću Use Case dijagram za inventuru ili u ovom slučaju samo označeni dio ovog općenitijeg Use Case dijagrama. Na dijagramu je vidljivo da korisnik (“obični zaposlenik”) može pregledati sve inventure te kao ekstenziju toga sve stavke određene inventure. Ta dva slučaja korištenja su dostupna s forme za pregled inventura. Ako je trenutno ulogiran admin, u ovom slučaju voditelj ljekarne, on s te forme može otvoriti formu za kreiranje inventurnog lista. To će učiti tako da klikne na gumb ‘Kreiraj inventurni list’. Također još jedna ekstenzija koja je vidljiva na dijagramu je slučaj korištenja Ažuriranje stanja robe. Pri kreiranju i popunjavanju inventurnog lista, bit će implementirano da se stanja robe, to jest lijekova, također mijenjaju (stanje količine određenog lijeka na zalihi). 
 
-[[https://github.com/foivz/pi22-eoreski-dskaro-hmiskic/blob/master/Documentation/usecase_inventura.png|alt=Use case invenutra]]
+[[https://github.com/foivz/pi22-eoreski-dskaro-hmiskic/blob/master/Documentation/usecase_hana.png|alt=Use case invenutra]]
 
 ### 2.4.4 Dijagram aktivnosti 
 U nastavku ću opisati jedan dijagram ponašanja, to jest dijagram aktivnosti. Na dijagramu postoje tri swimlane-a: admin, korisnik te sama aplikacija- PharmaTech. Ovdje je na detaljniji način prikazano koji sve koraci postoje pri izvršavanju funkcionlanosti inventure. Kao što je već prije navedeno, postoje dvije forme, prva koja se klikom na gumb otvara s glavne forme je forma za pregled. Druga koju samo admin može otvoriti s forme za pregled je forma za kreiranje inventurnog lista. U dva završna čvora, koja označavaju kraj dijagrama aktivnosti, ulaze samo aktivnosti ‘Zatvori formu’ . Jedan iz prve forme i drugi iz druge forme.
@@ -268,7 +268,7 @@ U nastavku ću opisati jedan dijagram ponašanja, to jest dijagram aktivnosti. N
 ### 2.4.5 Dijagram slijeda
 Nakon dijagrama aktivnosti, koji je predstavljao dijagram ponašanja, sljedeće ću opisati jedan dijagram međudjelovanja, to jest dijagram slijeda. Na dijagramu je prikazano kako klase ove funkcionlanosti međusobno komuniciraju. Korisnik će krenuti od glavne forme s koje dolazi do forme Pregled Inventura. Tamo osim što ima pregled svih završenih inventura može se kreirati i nova inventura, to jest inventurni list. Ono što se tu vidi,a nije se vidjelo na dijagramu aktivnosti je komunikacija s korisničkom kontrolom Inventura. Ona služi za dodavanje stavki invenuture. Također se vidi komunikacija aplikacije s bazom podataka. 
 
-[[https://github.com/foivz/pi22-eoreski-dskaro-hmiskic/blob/master/Documentation/dijagram_slijeda_inventura.png|alt=Dijagram slijeda invenutra]]
+[[https://github.com/foivz/pi22-eoreski-dskaro-hmiskic/blob/master/Documentation/DS_inventura.png|alt=Dijagram slijeda invenutra]]
 
 ### 2.4.6 Wireframes 
 Osim dijagrama i ERA modela za jasno shvaćanje ove, a i svake druge funkcionalnosti, napravljeni su wireframe-ovi formi koje će biti implementirane. One prate sve do sada objašnjeno. Prva forma je ‘Pregled inventura’, a druga je ‘Inventurni list’. Ispod su wireframe-ovi koji ih predstavljaju.
