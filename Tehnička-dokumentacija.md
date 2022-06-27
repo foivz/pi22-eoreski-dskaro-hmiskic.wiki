@@ -182,7 +182,7 @@ Funkcionalnost pregled lijekova koristi jednu tablicu – lijek. Tablica se sast
 ### 2.2.2 Dijagram klasa
 Dijagram klasa prikazuje klasu Lijek i formu PregledLijekovaForm. U klasama se nalaze atributi i operacije potrebne za realiziranje funkcionalnosti za pregled lijekova. Klase su povezane vezom asocijacije.
 
-[[https://github.com/foivz/pi22-eoreski-dskaro-hmiskic/blob/master/Documentation/dijagram_klasa_lijekovi.png|alt=dijagram-klasa-pregled-lijekova]]
+[[https://github.com/foivz/pi22-eoreski-dskaro-hmiskic/blob/master/Documentation/dijagram_klasa_pregled_finalno.png|alt=dijagram-klasa-pregled-lijekova]]
 
 ### 2.2.3 UseCase dijagram
 Prikazan je Use Case dijagram, dijagram slučajeva korištenja,  za pregled lijekova. Admin ima pristup svim funkcionalnostima kojima ima pristup i korisnik. Slučaj korištenja pregled lijekova je proširen ekstenzijama za pretragu lijekova, filtriranje lijekova i sortiranje lijekova.
@@ -216,7 +216,7 @@ Funkcionalnost upravljanje lijekovima koristi tri tablice – lijek, lijeci i si
 ### 2.3.2 Dijagram klasa
 Na dijagramu su prikazane klase Lijek, Lijeci i Simptom te klase formi PregledLijekovaForm, DodajLijekForm, DetaljiLijekaForm i AžurirajLijekForm. U svakoj klasi su prikazani atributi i operacije koje se koriste za realizaciju funkcionalnosti upravljanje lijekovima. Klase formi su povezane agregacijom dok su klase Lijek, Lijeci i Simptom povezane asoscijacijom (1 naprema više).
 
-[[https://github.com/foivz/pi22-eoreski-dskaro-hmiskic/blob/master/Documentation/dijagram_klasa_upravljanje_lijekovima.png|alt=dijagram-klasa-upravljanje-lijekovima]]
+[[https://github.com/foivz/pi22-eoreski-dskaro-hmiskic/blob/master/Documentation/dijagram_klasa_lijekovi_finalno.png|alt=dijagram-klasa-upravljanje-lijekovima]]
 
 ### 2.3.3 Use Case dijagram
 Prikazan je Use Case dijagram,to jest dijagram slučajeva korištenja, za upravljanje lijekovima. Admin ima pristup svim funkcionalnostima kao i korisnik. Korisnik komunicira s mogućim funkcionalnostima (dodavanje, ažuriranje i brisanje lijekova) preko gumbova za izvršavanje određenih funkcionalnosti, to jest slučajeva korištenja.
@@ -226,7 +226,7 @@ Prikazan je Use Case dijagram,to jest dijagram slučajeva korištenja, za upravl
 ### 2.3.4 Dijagram aktivnosti
 Korisniku je prikazana lista lijekova u bazi podataka. Korisnik može odabrati jednu od CRUD operacija-dodavanje novog lijeka, ažuriranje odabranog lijeka ili brisanje odabranog lijeka. Odabirom funkcionalnosti za dodavanje ili ažuriranje lijeka otvara se forma za željenu operaciju. Ukoliko korisnik odustane od odabrane funkcionalnosti, klikom gumba zatvara se forma te se podaci ne spremaju. Kako bi se kreirao novi lijek korisnik na određenoj formi treba kliknuti na gumb Dodaj dok za ažuriranje podataka o lijeku je potrebno na određenoj formi kliknuti na gumb Ažuriraj. Klikom na gumb Zatvori i na gumb Dodaj/Ažuriraj zatvara se novootvorena forma te se spremaju podaci ukoliko je tako naređeno.
 
-[[https://github.com/foivz/pi22-eoreski-dskaro-hmiskic/blob/master/Documentation/upravljanje_lijekovima_AD.png|alt=ad-upravljanje-lijekovima]]
+[[https://github.com/foivz/pi22-eoreski-dskaro-hmiskic/blob/master/Documentation/upravljanje_lijekovima_AD2.png|alt=ad-upravljanje-lijekovima]]
 
 ### 2.3.5 Wireframes
 Osim dijagrama i ERA modela za jasno shvaćanje ove, a i svake druge funkcionalnosti, napravljeni su wireframe-ovi formi koje će biti implementirane. One prate sve do sada objašnjeno. Prva forma je ‘Pregled lijekova’, druga ‘Dodaj lijek’ i treća ‘Ažuriraj lijek’. Ispod su wireframe-ovi koji ih predstavljaju.
