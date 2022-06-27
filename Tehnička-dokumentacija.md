@@ -135,7 +135,7 @@ Slika ispod prikazuje ERA dijagram cijele aplikacije na kojoj se nalazi 15 tabli
 
 Slika ispod prikazuje Use Case dijagram koji prikazuje slučajeve korištenja za cijelu aplikaciju. Postoje dvije uloge: korisnik i administrator. Korisnik predstavlja običnog zaposlenika ljekarne, dok administrator predstavlja voditelja ljekarne. U daljnjem tekstu bit će detaljnije opisani slučajevi korištenja.
 
-[[https://github.com/foivz/pi22-eoreski-dskaro-hmiskic/blob/master/Documentation/UseCase_PharmaTech.png|alt=usecase-pharmatech]]
+[[https://github.com/foivz/pi22-eoreski-dskaro-hmiskic/blob/master/Documentation/UseCase_finalno.png|alt=usecase-pharmatech]]
 
 ## 2.1 Prijava
 U sljedećim će potpoglavljima detaljnije biti objašnjena funkcionalnost „Prijava“.
