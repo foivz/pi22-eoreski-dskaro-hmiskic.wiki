@@ -226,7 +226,7 @@ Prikazan je Use Case dijagram,to jest dijagram slučajeva korištenja, za upravl
 ### 2.3.4 Dijagram aktivnosti
 Korisniku je prikazana lista lijekova u bazi podataka. Korisnik može odabrati jednu od CRUD operacija-dodavanje novog lijeka, ažuriranje odabranog lijeka ili brisanje odabranog lijeka. Odabirom funkcionalnosti za dodavanje ili ažuriranje lijeka otvara se forma za željenu operaciju. Ukoliko korisnik odustane od odabrane funkcionalnosti, klikom gumba zatvara se forma te se podaci ne spremaju. Kako bi se kreirao novi lijek korisnik na određenoj formi treba kliknuti na gumb Dodaj dok za ažuriranje podataka o lijeku je potrebno na određenoj formi kliknuti na gumb Ažuriraj. Klikom na gumb Zatvori i na gumb Dodaj/Ažuriraj zatvara se novootvorena forma te se spremaju podaci ukoliko je tako naređeno.
 
-[[https://github.com/foivz/pi22-eoreski-dskaro-hmiskic/blob/master/Documentation/upravljanje_lijekovima_AD2.vpd.png|alt=ad-upravljanje-lijekovima]]
+[[https://github.com/foivz/pi22-eoreski-dskaro-hmiskic/blob/master/Documentation/upravljanje_lijekovima_AD.png|alt=ad-upravljanje-lijekovima]]
 
 ### 2.3.5 Wireframes
 Osim dijagrama i ERA modela za jasno shvaćanje ove, a i svake druge funkcionalnosti, napravljeni su wireframe-ovi formi koje će biti implementirane. One prate sve do sada objašnjeno. Prva forma je ‘Pregled lijekova’, druga ‘Dodaj lijek’ i treća ‘Ažuriraj lijek’. Ispod su wireframe-ovi koji ih predstavljaju.
