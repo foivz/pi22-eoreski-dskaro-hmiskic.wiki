@@ -131,7 +131,7 @@ Svaki član tima odgovoran je za određeni dio dizajna softverskog sustava naved
 
 Slika ispod prikazuje ERA dijagram cijele aplikacije na kojoj se nalazi 15 tablica. Postoje različite vrste veza među tablicama koje će naknadno biti objašnjene.
 
-[[https://github.com/foivz/pi22-eoreski-dskaro-hmiskic/blob/master/Documentation/ERA_finalno.png|alt=era-pharmatech]]
+[[https://github.com/foivz/pi22-eoreski-dskaro-hmiskic/blob/master/Documentation/ERA_PharmaTech.png|alt=era-pharmatech]]
 
 Slika ispod prikazuje Use Case dijagram koji prikazuje slučajeve korištenja za cijelu aplikaciju. Postoje dvije uloge: korisnik i administrator. Korisnik predstavlja običnog zaposlenika ljekarne, dok administrator predstavlja voditelja ljekarne. U daljnjem tekstu bit će detaljnije opisani slučajevi korištenja.
 
