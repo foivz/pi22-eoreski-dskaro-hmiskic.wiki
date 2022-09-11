@@ -182,7 +182,7 @@ Funkcionalnost pregled lijekova koristi jednu tablicu – lijek. Tablica se sast
 ### 2.2.2 Dijagram klasa
 Dijagram klasa prikazuje klasu Lijek i formu PregledLijekovaForm. U klasama se nalaze atributi i operacije potrebne za realiziranje funkcionalnosti za pregled lijekova. Klase su povezane vezom asocijacije.
 
-[[https://github.com/foivz/pi22-eoreski-dskaro-hmiskic/blob/master/Documentation/dijagram_klasa_pregled_finalno.png|alt=dijagram-klasa-pregled-lijekova]]
+[[https://github.com/foivz/pi22-eoreski-dskaro-hmiskic/blob/master/Documentation/dijagram_klasa_lijekovi.png|alt=dijagram-klasa-pregled-lijekova]]
 
 ### 2.2.3 UseCase dijagram
 Prikazan je Use Case dijagram, dijagram slučajeva korištenja,  za pregled lijekova. Admin ima pristup svim funkcionalnostima kojima ima pristup i korisnik. Slučaj korištenja pregled lijekova je proširen ekstenzijama za pretragu lijekova, filtriranje lijekova i sortiranje lijekova.
